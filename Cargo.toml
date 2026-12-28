@@ -1,0 +1,22 @@
+[package]
+name = "remotegpu-ctk"
+version = "0.1.0"
+edition = "2024"
+description = "Docker integration for Lupine remote GPUs"
+license = "Apache-2.0"
+repository = "https://github.com/YuxinZhaozyx/remoteGPU-container-toolkit"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4.5", features = ["derive"] }
+crossterm = "0.29"
+ratatui = { version = "0.30", default-features = false, features = ["crossterm", "layout-cache", "underline-color"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+toml = "1"
+
+[profile.dist]
+inherits = "release"
+lto = "thin"
+

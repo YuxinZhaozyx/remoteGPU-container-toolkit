@@ -1,0 +1,9 @@
+[workspace]
+members = ["cargo:."]
+
+[dist]
+cargo-dist-version = "0.34.0"
+ci = "github"
+installers = ["shell"]
+targets = ["x86_64-unknown-linux-musl"]
+
